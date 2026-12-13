@@ -4,6 +4,8 @@ Complète le skill global `new-component` (dépôt `valdence-claude-skills`) : c
 
 **JSDoc** : le projet n'en utilise pas, et le code neuf n'en ajoute pas (exception au skill global, décision du propriétaire du 2026-12-13). Les exemples du skill global se lisent sans leurs blocs JSDoc.
 
+**Commentaires** : en français (décision du propriétaire du 2026-12-13), comme le site ; le code neuf s'y tient, les commentaires anglais existants ne sont pas réécrits au passage.
+
 ## Où il va
 
 - `src/components/sections/` : les sections pleine largeur de la page unique (`Hero.tsx`, `Services.tsx`…). Serveur par défaut ; seuls `Navbar` et `Contact` sont `'use client'`.
