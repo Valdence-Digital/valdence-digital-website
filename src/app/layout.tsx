@@ -28,7 +28,6 @@ export const metadata: Metadata = {
       'Création, audit et référencement de sites web à Toulouse : SEO local, visibilité dans les IA, intégration IA. Yannick Bernard, développeur full-stack depuis 2014.',
     type: 'website',
     locale: 'fr_FR',
-    images: [{ url: '/og-image.png', width: 1200, height: 630 }], 
   },
 }
 
