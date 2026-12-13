@@ -2,6 +2,8 @@
 
 Complète l'agent global `frontend-dev` (dépôt `valdence-claude-skills`) : ce fichier nomme les chemins, les helpers et les règles du projet, et l'emporte sur le texte global partout où les deux diffèrent.
 
+**JSDoc** : le projet n'en utilise pas, et le code neuf n'en ajoute pas (exception au skill global, décision du propriétaire du 2026-12-13). Les exemples du skill global se lisent sans leurs blocs JSDoc.
+
 ## Le projet
 
 Site vitrine d'une seule page, en français, à la racine du dépôt (pas de dossier `frontend/`) : Next.js 16 (App Router, `output: 'standalone'`), React 19, TypeScript strict, Tailwind 4, Zod 4, `nodemailer`, Vitest, pnpm. Alias `@/` vers `src/`.

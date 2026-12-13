@@ -2,6 +2,8 @@
 
 Complète le skill global `email-template` (dépôt `valdence-claude-skills`) : ce fichier nomme les chemins, les helpers et les règles du projet, et l'emporte sur le texte global partout où les deux diffèrent.
 
+**JSDoc** : le projet n'en utilise pas, et le code neuf n'en ajoute pas (exception au skill global, décision du propriétaire du 2026-12-13). Les exemples du skill global se lisent sans leurs blocs JSDoc.
+
 ## Ce qui existe
 
 Un seul e-mail : la notification d'une prise de contact, envoyée au propriétaire du site. Il est construit et envoyé **dans la Server Action elle-même**, `src/app/actions/contact.ts`, par `nodemailer` (SMTP OVH). Le projet n'a donc ni constante de noms de gabarits, ni module de rendu, ni module d'envoi, ni traductions, ni Mailpit, ni test qui lit un vrai mail : les étapes 1, 4 et 6 du skill global ne s'appliquent pas en l'état.

@@ -2,6 +2,8 @@
 
 Complète le skill global `new-validation` (dépôt `valdence-claude-skills`) : ce fichier nomme les chemins, les helpers et les règles du projet, et l'emporte sur le texte global partout où les deux diffèrent.
 
+**JSDoc** : le projet n'en utilise pas, et le code neuf n'en ajoute pas (exception au skill global, décision du propriétaire du 2026-12-13). Les exemples du skill global se lisent sans leurs blocs JSDoc.
+
 ## Où vit le schéma
 
 - Un fichier plat par domaine sous `src/lib/`, nommé `<domaine>-validation.ts` : seul exemple, `src/lib/contact-validation.ts` (`contactSchema`). Pas de dossier `lib/validation/`, pas de fichier de schémas partagés, pas de fichier de clés d'erreur.

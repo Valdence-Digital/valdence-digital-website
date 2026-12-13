@@ -2,6 +2,8 @@
 
 Complète le skill global `new-component` (dépôt `valdence-claude-skills`) : ce fichier nomme les chemins, les helpers et les règles du projet, et l'emporte sur le texte global partout où les deux diffèrent.
 
+**JSDoc** : le projet n'en utilise pas, et le code neuf n'en ajoute pas (exception au skill global, décision du propriétaire du 2026-12-13). Les exemples du skill global se lisent sans leurs blocs JSDoc.
+
 ## Où il va
 
 - `src/components/sections/` : les sections pleine largeur de la page unique (`Hero.tsx`, `Services.tsx`…). Serveur par défaut ; seuls `Navbar` et `Contact` sont `'use client'`.

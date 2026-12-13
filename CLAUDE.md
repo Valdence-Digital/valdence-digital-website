@@ -2,12 +2,6 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## gstack
-
-Use the `/browse` skill from gstack for all web browsing. Never use `mcp__claude-in-chrome__*` tools.
-
-Available gstack skills: `/office-hours`, `/plan-ceo-review`, `/plan-eng-review`, `/plan-design-review`, `/design-consultation`, `/design-shotgun`, `/design-html`, `/review`, `/ship`, `/land-and-deploy`, `/canary`, `/benchmark`, `/browse`, `/connect-chrome`, `/qa`, `/qa-only`, `/design-review`, `/setup-browser-cookies`, `/setup-deploy`, `/setup-gbrain`, `/retro`, `/investigate`, `/document-release`, `/document-generate`, `/codex`, `/cso`, `/autoplan`, `/plan-devex-review`, `/devex-review`, `/careful`, `/freeze`, `/guard`, `/unfreeze`, `/gstack-upgrade`, `/learn`
-
 ## Commands
 
 ```bash
@@ -47,11 +41,11 @@ Each section has an HTML `id` used for scroll navigation: `#services`, `#why-us`
 
 ### Tailwind theme
 
-Custom colors: `background` (#f5f7f6), `foreground` (#111827), `muted` (#6b7280), `teal` (#0d9488), `teal-dark` (#0f2a27). Custom fonts: `font-sora` (headings) and `font-dm-sans` (body), loaded via `next/font/google` in `layout.tsx`.
+Tailwind 4 reads the theme from `src/app/globals.css` (`:root` and `@theme inline`), the only source of the colours: `background` (#eaeceb), `foreground` (#111827), `muted` (#6b7280), `teal` (#0d9488), `teal-dark` (#0f2a27). `tailwind.config.ts` is not loaded (no `@config` in `globals.css`). Custom fonts: `font-sora` (headings) and `font-dm-sans` (body), loaded via `next/font/google` in `layout.tsx`.
 
 ### Environment variables
 
-Required for full functionality (see `.env.example`):
+Required for full functionality:
 
 | Variable | Purpose |
 |---|---|
@@ -76,19 +70,10 @@ The global skills and the `frontend-dev` agent of the `valdence-claude-skills` r
 
 ## Skill routing
 
-When the user's request matches an available skill, invoke it via the Skill tool. When in doubt, invoke the skill.
-
-Key routing rules:
-- Product ideas/brainstorming → invoke /office-hours
-- Strategy/scope → invoke /plan-ceo-review
-- Architecture → invoke /plan-eng-review
-- Design system/plan review → invoke /design-consultation or /plan-design-review
-- Full review pipeline → invoke /autoplan
-- Bugs/errors → invoke /investigate
-- QA/testing site behavior → invoke /qa or /qa-only
-- Code review/diff check → invoke /review
-- Visual polish → invoke /design-review
-- Ship/deploy/PR → invoke /ship or /land-and-deploy
-- Save progress → invoke /context-save
-- Resume context → invoke /context-restore
-- Author a backlog-ready spec/issue → invoke /spec
+When the user's request matches an available skill, invoke it via the Skill tool. The skills are the global ones of the `valdence-claude-skills` repository (gstack is not used):
+- Product ideas, design of a change → `brainstorming`, then `writing-plans`
+- Executing a plan → `subagent-driven-development` (or `executing-plans` inline)
+- Bugs/errors → `systematic-debugging`
+- A page, a section or component, a schema, an e-mail → `new-page`, `new-component`, `new-validation`, `email-template` (with their addenda)
+- Code review/diff check → `review-checklist`, then `requesting-code-review`
+- Before claiming work done → `verification-before-completion`; merging a branch → `finishing-a-development-branch`
