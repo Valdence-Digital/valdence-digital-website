@@ -70,6 +70,10 @@ Vitest (config in `vitest.config.mts`, test APIs imported explicitly from `vites
 - `google-places.test.ts` - `transformReview` mapping and optional field defaults
 - `no-long-dashes.test.ts` - scans every text file in the repo and fails on any en dash or em dash (literal or HTML entity); use a plain hyphen instead
 
+## Skill addenda
+
+The global skills and the `frontend-dev` agent of the `valdence-claude-skills` repository read this project's rules in `.claude/skill-addenda/<name>.md`, which win over the shared text: `new-page.md`, `new-component.md`, `new-validation.md`, `email-template.md`, `review-checklist.md` and `frontend-dev.md` (no `new-chart` or `db-schema`: the project has neither Recharts nor Prisma). A project rule goes into its addendum, never into the global skill.
+
 ## Skill routing
 
 When the user's request matches an available skill, invoke it via the Skill tool. When in doubt, invoke the skill.
