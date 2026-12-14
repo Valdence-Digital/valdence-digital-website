@@ -9,7 +9,7 @@ const IGNORED_DIRS = new Set([
   '.next',
   '.claude',
   '.gstack',
-  '.superpowers',
+  '.agent-work',
   'node_modules',
   'out',
   'build',

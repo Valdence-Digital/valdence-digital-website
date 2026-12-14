@@ -30,7 +30,7 @@ Complète le skill global `review-checklist` (dépôt `valdence-claude-skills`) 
 
 ## Gardes et commandes
 
-- `__tests__/no-long-dashes.test.ts` : parcourt tous les fichiers texte du dépôt (hors `.git`, `.next`, `.claude`, `.gstack`, `.superpowers`, `node_modules`, `out`, `build`, `coverage`).
+- `__tests__/no-long-dashes.test.ts` : parcourt tous les fichiers texte du dépôt (hors `.git`, `.next`, `.claude`, `.gstack`, `.agent-work`, `node_modules`, `out`, `build`, `coverage`).
 - `__tests__/structured-data.test.ts` : chaque service de `src/data/services.ts` a son nœud `Service` dans le JSON-LD.
 - `__tests__/contact-validation.test.ts`, `__tests__/google-places.test.ts` : schéma de contact et mapping des avis.
 - Pas de test de composant : Vitest en environnement `node`, `__tests__/**/*.test.ts` seulement.

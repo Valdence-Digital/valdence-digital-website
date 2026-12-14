@@ -269,7 +269,7 @@ out/
 .env*.local
 
 # Visual brainstorming sessions
-.superpowers/
+.agent-work/
 ```
 
 ---

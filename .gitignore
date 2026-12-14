@@ -106,5 +106,5 @@ next-env.d.ts
 .dynamodb/
 
 # Visual brainstorming sessions
-.superpowers/
+.agent-work/
 .gstack/

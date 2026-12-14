@@ -8,7 +8,7 @@
 
 **Tech Stack:** Next.js 16 (App Router), TypeScript, Tailwind CSS v4, Nodemailer, Google Places API, Simple Icons, Sora + DM Sans (Google Fonts)
 
-**Spec:** `docs/superpowers/specs/2026-05-19-valdence-digital-onepage-design.md`
+**Spec:** `docs/agent-work/specs/2026-05-19-valdence-digital-onepage-design.md`
 
 ---
 

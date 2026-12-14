@@ -3,4 +3,4 @@ node_modules
 .git
 .env.local
 .env*.local
-.superpowers
+.agent-work
